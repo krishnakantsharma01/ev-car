@@ -1,0 +1,82 @@
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: black;
+  padding: 0 40px;
+  height: 60px;
+  font-family: Arial, sans-serif;
+  width: 100vw;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.nav-logo {
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.nav-menu li {
+  font-size: 1.1rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu a {
+  color: white; /* default link color */
+  text-decoration: none;
+  padding: 0;
+  border-radius: 4px;
+  transition: color 0.2s ease, background-color 0.2s ease;
+  display: inline-block;
+  margin: 0;
+}
+
+.nav-menu a.active {
+  color: #27e486;
+  font-weight: 600;
+}
+
+.nav-menu a:hover {
+  color: #a1f0c0;
+}
+
+.nav-contact a {
+  background: #27e486;
+  color: #181818;
+  font-weight: 700;
+  padding: 8px 24px;          /* added vertical and horizontal padding */
+  border-radius: 30px;        /* smooth pill shape */
+  transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+  margin: 0;
+  box-shadow: 0 2px 6px rgba(39, 228, 134, 0.5); /* subtle glow */
+  display: inline-block;
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+  font-size: 1.1rem;
+}
+
+.nav-contact a:hover {
+  background: #1ecf70;
+  color: white;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(30, 207, 112, 0.7);
+}
